@@ -78,3 +78,4 @@ section { padding:clamp(3rem,7vw,5.5rem) 0; }
 details { border-bottom:1px solid var(--line); padding:.9rem 0; } summary { font-weight:600; cursor:pointer; } details p { margin:.6rem 0 0; color:var(--soft); }
 footer { border-top:1px solid var(--line); padding:2rem 0 3rem; color:var(--soft); font-size:.92rem; } footer p { max-width:85ch; }
 @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
+button.btn-main { font:inherit; font-weight:600; cursor:pointer; }

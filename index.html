@@ -15,7 +15,9 @@
 <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
 <link rel="stylesheet" href="css/themes.css">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/contact.css">
 <script src="js/theme.js"></script>
+<script src="js/contact.js" data-product="MyDocuments" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
@@ -24,7 +26,7 @@
   <a class="home" href="https://thomasgpeters.github.io/imagery-business-systems-site/" aria-label="Imagery Business Systems home page"><span aria-hidden="true">&larr;</span> <span class="wide">Imagery </span>Home</a>
   <a class="brand" href="#top"><img src="images/imagery_mark_white.png" alt="">Imagery MyDocuments</a>
   <nav aria-label="Main">
-    <a href="#how">How it works</a><a href="#download">Download</a><a href="#questions">Questions</a>
+    <a href="#how">How it works</a><a href="#download">Download</a><a href="#questions">Questions</a><a href="#contact">Contact</a>
     <label hidden>Theme <select id="theme"><option value="base">Base</option><option value="light">Light</option><option value="dark">Dark</option><option value="colorful">Colorful</option></select></label>
   </nav>
 </header>
@@ -96,7 +98,8 @@
     <h2>Download MyDocuments for Mac</h2>
     <p>Free, for your own drive and for the shared folders on your network. This is an early release.</p>
     <!-- download:start (tools/set_download.py replaces everything down to download:end) -->
-    <p><span class="btn-main off">The download is coming soon</span></p>
+    <p>The download is coming soon.</p>
+    <p><button type="button" class="btn-main" data-contact data-message="Please tell me when MyDocuments is ready to download.">Tell me when it's ready</button></p>
     <!-- download:end -->
     <table class="mt-3"><tbody>
       <tr><th scope="row">Mac</th><td>Apple Silicon, macOS 13 or newer</td></tr>
@@ -123,10 +126,14 @@
     <details><summary>Does it work with a shared folder on our network?</summary><p>Yes, at no charge. When the shared folder is not connected, MyDocuments waits and carries on once it is back.</p></details>
     <details><summary>Can it sort a whole drive for me?</summary><p>Not yet. Today it files what lands in the folders it watches, one approval at a time.</p></details>
     <details><summary>Does it have to stay open?</summary><p>No. Close the window and it keeps watching. The icon in the menu bar opens it, stops it and starts it again.</p></details>
-    <details><summary>Our company needs shared records, not only folders. Is there more?</summary><p>Yes. MyDocuments is also the client for Imagery ECM, our document server for organizations: approved files are then sent to ECM. Connecting to it needs an Imagery ECM licence. <a href="https://imagery-business-systems.com">Ask us about it</a>.</p></details>
+    <details><summary>Our company needs shared records, not only folders. Is there more?</summary><p>Yes. MyDocuments is also the client for Imagery ECM, our document server for organizations: approved files are then sent to ECM. Connecting to it needs an Imagery ECM licence. <a href="https://imagery-business-systems.com" data-contact="Imagery ECM">Ask us about it</a>.</p></details>
     <details><summary>Is there a Windows version?</summary><p>No. The Mac comes first.</p></details>
   </div>
 </div></div></section>
+<section id="contact" class="band"><div class="container d-lg-flex align-items-center justify-content-between">
+  <div><h2>A question, or files that won't sort?</h2><p class="lead soft mb-lg-0">Tell us what you'd like MyDocuments to file for you, at home or at work.</p></div>
+  <p class="mb-0 flex-shrink-0"><button type="button" class="btn-main" data-contact>Get in touch</button></p>
+</div></section>
 </main>
 <footer><div class="container">
   <p>&copy; 2026 <a href="https://imagery-business-systems.com">Imagery Business Systems, LLC</a>. The pictures show MyDocuments with sample files.</p>
