@@ -68,6 +68,13 @@ section { padding:clamp(3rem,7vw,5.5rem) 0; }
 .get table { width:100%; } .get th, .get td { padding:.65rem .8rem .65rem 0; border-top:1px solid var(--line); vertical-align:top; } .get th { white-space:nowrap; }
 .get code { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.85em; overflow-wrap:anywhere; color:inherit; }
 .steps li { margin-bottom:.7rem; padding-left:.3rem; max-width:60ch; } .steps li::marker { color:var(--accent); font-weight:700; }
+/* Try it: a name in, a folder out (js/try.js) */
+.try label { display:block; font-weight:600; margin-bottom:.35rem; } .try input { width:100%; font-size:1.15rem; padding:.7rem .9rem; border-radius:10px; border:1px solid var(--line); background:var(--page); color:var(--text); }
+.try.over { outline:3px dashed var(--accent); outline-offset:4px; }
+.chips { margin:.9rem 0 0; color:var(--soft); font-size:.95rem; max-width:none; } .chips button { margin:.25rem 0 0 .4rem; padding:.2rem .75rem; border-radius:999px; border:1px solid var(--line); background:var(--page); color:var(--text); } .chips button:hover { border-color:var(--accent); }
+.try-out { margin-top:1.4rem; padding-top:1.3rem; border-top:1px solid var(--line); }
+.try-out .place { font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:clamp(1.3rem,3vw,1.8rem); line-height:1.2; padding-left:.8rem; border-left:5px solid var(--accent); overflow-wrap:anywhere; } .try-out.ask .place { border-left-style:dashed; }
+.meter { height:8px; border-radius:99px; background:var(--line); overflow:hidden; margin-bottom:.8rem; } .meter i { display:block; height:100%; width:0; background:var(--accent); transition:width .4s; }
 details { border-bottom:1px solid var(--line); padding:.9rem 0; } summary { font-weight:600; cursor:pointer; } details p { margin:.6rem 0 0; color:var(--soft); }
 footer { border-top:1px solid var(--line); padding:2rem 0 3rem; color:var(--soft); font-size:.92rem; } footer p { max-width:85ch; }
 @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }

@@ -44,6 +44,24 @@
 </div>
 </div>
 <main id="main">
+<section id="try"><div class="container">
+  <div class="row g-4 g-lg-5 align-items-center">
+    <div class="col-lg-5"><h2>What would it do with yours?</h2>
+      <p>Type the name of a file that has been sitting on your desktop, or drop the file on the box. You'll see the folder MyDocuments would suggest, and why.</p>
+      <p class="soft">These are the fifteen rules it starts with. In the app you can change them or add your own. This page reads only the name and the date; your file isn't opened or sent anywhere.</p></div>
+    <div class="col-lg-7"><div id="try-box" class="get try" hidden>
+      <label for="try-name">File name</label>
+      <input id="try-name" type="text" value="Receipt new tires.pdf" autocomplete="off" spellcheck="false">
+      <p class="chips">Or one of these: <button type="button" data-name="IMG_4471.heic">IMG_4471.heic</button><button type="button" data-name="Roofing contract signed.pdf">Roofing contract signed.pdf</button><button type="button" data-name="Screenshot 9.41.png">Screenshot 9.41.png</button><button type="button" data-name="scan0007.pdf">scan0007.pdf</button></p>
+      <div class="try-out" aria-live="polite">
+        <p class="place"></p>
+        <div class="meter" aria-hidden="true"><i></i></div>
+        <p class="mb-0"><strong class="sure"></strong> <span class="why soft"></span></p>
+      </div>
+    </div><noscript><img class="shot" src="images/waiting.webp" width="1600" height="1037" alt="The Dropped files list with its suggestions"></noscript></div>
+  </div>
+</div><script src="js/try.js" defer></script></section>
+
 <section id="how" class="alt"><div class="container">
   <div class="row g-4 g-lg-5 align-items-center feature">
     <div class="col-lg-5"><h2>It suggests a place</h2>

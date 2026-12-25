@@ -5,6 +5,7 @@ One page: what MyDocuments does, and the free Mac download. Plain files, served 
 | | |
 |---|---|
 | `index.html` | the page |
+| `js/try.js` | "What would it do with yours?": the fifteen starting rules of MyDocuments (its `database/starter_rules.sql`); change them there first |
 | `css/themes.css` | the colours of each theme: Base (follows the computer), Light, Dark, Colorful |
 | `css/site.css` | layout and type; uses the themes' tokens, holds no colours |
 | `vendor/bootstrap/` | Bootstrap 5.3.3 (MIT) |
